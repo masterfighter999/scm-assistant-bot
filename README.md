@@ -50,6 +50,9 @@ The agent follows a strict multi-step workflow when answering questions to ensur
 
 ## ✨ Advantages of Vectorless RAG Architecture
 
+> [!NOTE]
+> This project intentionally departs from traditional vector-embedding RAG approaches. These design decisions are based on experience gained while working with RAG technology. I will be publishing a paper on RAG at [rag4reports.github.io](https://rag4reports.github.io/).
+
 This chatbot leverages a **Vectorless RAG** approach. Instead of converting PDF guidelines and database tables into vector embeddings and storing them in a vector database, it connects directly to structured tools. This design delivers several key improvements over traditional vector RAG:
 
 ### 1. 100% Deterministic Rule Matching (No Semantic Hallucinations)
