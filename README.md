@@ -2,6 +2,9 @@
 
 This repository contains the Flowise Chatflow configuration (`scm_assistant.json`) for the **Supply Chain Governance & Performance Assistant**. The assistant acts as an AI-powered analyst that integrates PDF-based policy documentation with a live supplier database to analyze compliance, track supplier performance, and recommend operational actions.
 
+> [!NOTE]
+> This project intentionally departs from traditional vector-embedding RAG approaches. These design decisions are based on experience gained while working with RAG technology. I will be publishing a paper on RAG at [rag4reports.github.io](https://rag4reports.github.io/).
+
 ## 🌐 Live Demo
 
 You can try the hosted interactive version of the assistant here:
@@ -49,9 +52,6 @@ The agent follows a strict multi-step workflow when answering questions to ensur
 ---
 
 ## ✨ Advantages of Vectorless RAG Architecture
-
-> [!NOTE]
-> This project intentionally departs from traditional vector-embedding RAG approaches. These design decisions are based on experience gained while working with RAG technology. I will be publishing a paper on RAG at [rag4reports.github.io](https://rag4reports.github.io/).
 
 This chatbot leverages a **Vectorless RAG** approach. Instead of converting PDF guidelines and database tables into vector embeddings and storing them in a vector database, it connects directly to structured tools. This design delivers several key improvements over traditional vector RAG:
 
